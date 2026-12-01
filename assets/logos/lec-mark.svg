@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" role="img" aria-label="Lakshya Excellence Challenge Emblem">
+  <rect x="2" y="2" width="44" height="44" rx="10" fill="#121A2B" stroke="#4169FF" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M14 14V34H25" stroke="#F8FAFF" stroke-width="2.75" stroke-linecap="square"/>
+  <path d="M22 14H34M22 24H31M22 34H34" stroke="#4169FF" stroke-width="2.5" stroke-linecap="square"/>
+  <circle cx="34" cy="14" r="2.25" fill="#F2C66D"/>
+</svg>

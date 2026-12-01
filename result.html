@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Result | Lakshya Excellence Challenge 2027</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logos/lec-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/exam.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <header class="navbar is-scrolled">
+        <div class="container navbar__inner">
+            <a href="index.html" class="brand-lockup">
+                <img src="assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">LEC <span>2027</span></span>
+                    <span class="brand-lockup__sub">Demo Examination Result</span>
+                </span>
+            </a>
+            <div class="navbar__actions" style="display: flex;">
+                <a href="admin/index.html" class="btn btn--primary btn--sm">Open Demo Admin →</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="reg-page">
+        <div class="container" style="max-width: 1060px;">
+            <div class="prototype-banner" role="note">
+                <div>
+                    <strong>Illustrative Prototype Result (Not Official):</strong>
+                    <span>Calculated live from your selected answers in this browser session. Scholarship bands shown below are illustrative only.</span>
+                </div>
+                <span class="badge badge--gold">Demo Score</span>
+            </div>
+
+            <div id="result-root">
+                <!-- Populated by scripts/result.js -->
+            </div>
+        </div>
+    </main>
+
+    <script defer src="scripts/utils.js"></script>
+    <script defer src="scripts/exam-questions.js"></script>
+    <script defer src="scripts/result.js"></script>
+</body>
+</html>

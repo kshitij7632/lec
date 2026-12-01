@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | Lakshya Excellence Challenge 2027</title>
+    <meta name="description" content="Register for the Lakshya Excellence Challenge 2027 — academic talent hunt and scholarship competition for Classes 8 to 12.">
+
+    <link rel="icon" type="image/svg+xml" href="assets/logos/lec-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <a href="#reg-main" class="skip-link">Skip to registration form</a>
+
+    <!-- Navigation -->
+    <header class="navbar is-scrolled" id="navbar">
+        <div class="container navbar__inner">
+            <a href="index.html" class="brand-lockup" aria-label="Back to LEC 2027 Home">
+                <img src="assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">LEC <span>2027</span></span>
+                    <span class="brand-lockup__sub">Lakshya Private Tuitions</span>
+                </span>
+            </a>
+
+            <div class="navbar__actions" style="display: flex;">
+                <a href="index.html" class="btn btn--secondary btn--sm">← Back to Overview</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="reg-page" id="reg-main">
+        <div class="container reg-shell">
+            <!-- Backend / Prototype Notice -->
+            <div class="prototype-banner" id="reg-backend-banner" role="note">
+                <div>
+                    <strong id="reg-banner-title">Checking Backend Status...</strong>
+                    <span id="reg-banner-desc">Verifying registration service configuration.</span>
+                </div>
+                <span class="badge badge--gold" id="reg-status-badge">Checking</span>
+            </div>
+
+            <div class="section-header" style="margin-bottom: 1.75rem;">
+                <span class="eyebrow" style="margin-bottom: 0.35rem;">
+                    <span class="eyebrow__dot" aria-hidden="true"></span>
+                    LEC 2027 · CANDIDATE REGISTRATION
+                </span>
+                <h1 class="display-lg">ENTER THE CHALLENGE.</h1>
+            </div>
+
+            <!-- 5-Step Progress Indicator -->
+            <ol class="stepper" id="reg-stepper" aria-label="Registration Progress">
+                <li class="stepper__item is-active" data-step-indicator="1">
+                    <div class="stepper__bar"></div>
+                    <span class="stepper__label">01. Student</span>
+                </li>
+                <li class="stepper__item" data-step-indicator="2">
+                    <div class="stepper__bar"></div>
+                    <span class="stepper__label">02. Contact</span>
+                </li>
+                <li class="stepper__item" data-step-indicator="3">
+                    <div class="stepper__bar"></div>
+                    <span class="stepper__label">03. Details</span>
+                </li>
+                <li class="stepper__item" data-step-indicator="4">
+                    <div class="stepper__bar"></div>
+                    <span class="stepper__label">04. Review</span>
+                </li>
+                <li class="stepper__item" data-step-indicator="5">
+                    <div class="stepper__bar"></div>
+                    <span class="stepper__label">05. Confirmed</span>
+                </li>
+            </ol>
+
+            <!-- Multi-Step Form Card -->
+            <div class="reg-card">
+                <form id="lec-registration-form" novalidate>
+                    <!-- Step 1: Student Information -->
+                    <section class="reg-step is-active" data-step="1" aria-labelledby="step1-title">
+                        <h2 class="display-md" id="step1-title">Student Information</h2>
+                        <p class="text-muted" style="margin-top: 0.35rem; font-size: 0.92rem;">
+                            Enter the candidate's academic details as per school records.
+                        </p>
+
+                        <div class="form-grid">
+                            <div class="form-field form-field--full">
+                                <label for="fullName" class="form-label">Full Name</label>
+                                <input type="text" id="fullName" name="fullName" class="form-input" placeholder="e.g. Aarav Sharma" autocomplete="name" required>
+                                <span class="form-error" id="error-fullName" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="dob" class="form-label">Date of Birth</label>
+                                <input type="date" id="dob" name="dob" class="form-input" required>
+                                <span class="form-error" id="error-dob" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="currentClass" class="form-label">Current Class</label>
+                                <select id="currentClass" name="currentClass" class="form-select" required>
+                                    <option value="">Select standard</option>
+                                    <option value="8">Class 8</option>
+                                    <option value="9">Class 9</option>
+                                    <option value="10">Class 10</option>
+                                    <option value="11">Class 11</option>
+                                    <option value="12">Class 12</option>
+                                </select>
+                                <span class="form-error" id="error-currentClass" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="schoolName" class="form-label">School / Junior College Name</label>
+                                <input type="text" id="schoolName" name="schoolName" class="form-input" placeholder="Enter your current school name" required>
+                                <span class="form-error" id="error-schoolName" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="reg-nav">
+                            <a href="index.html" class="btn btn--ghost">Cancel</a>
+                            <button type="button" class="btn btn--primary" data-next-step="2">
+                                Continue to Contact <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Step 2: Contact Information -->
+                    <section class="reg-step" data-step="2" aria-labelledby="step2-title">
+                        <h2 class="display-md" id="step2-title">Contact Information</h2>
+                        <p class="text-muted" style="margin-top: 0.35rem; font-size: 0.92rem;">
+                            Used for exam updates, admit details, and result notifications.
+                        </p>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="studentPhone" class="form-label">Student Phone Number</label>
+                                <input type="tel" id="studentPhone" name="studentPhone" class="form-input" inputmode="numeric" placeholder="10-digit mobile number" maxlength="15" required>
+                                <span class="form-error" id="error-studentPhone" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="parentPhone" class="form-label">Parent / Guardian Phone Number</label>
+                                <input type="tel" id="parentPhone" name="parentPhone" class="form-input" inputmode="numeric" placeholder="10-digit mobile number" maxlength="15" required>
+                                <span class="form-error" id="error-parentPhone" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <label for="email" class="form-label">Email Address <span>(Optional)</span></label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="student@example.com" autocomplete="email">
+                                <span class="form-error" id="error-email" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="reg-nav">
+                            <button type="button" class="btn btn--secondary" data-prev-step="1">← Back</button>
+                            <button type="button" class="btn btn--primary" data-next-step="3">
+                                Continue to Details <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Step 3: Additional Information -->
+                    <section class="reg-step" data-step="3" aria-labelledby="step3-title">
+                        <h2 class="display-md" id="step3-title">Additional Information</h2>
+                        <p class="text-muted" style="margin-top: 0.35rem; font-size: 0.92rem;">
+                            Help us organize centre and examination logistics for your standard.
+                        </p>
+
+                        <div class="form-grid">
+                            <div class="form-field">
+                                <label for="cityArea" class="form-label">City / Area</label>
+                                <input type="text" id="cityArea" name="cityArea" class="form-input" placeholder="e.g. Pune / Kothrud" required>
+                                <span class="form-error" id="error-cityArea" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="examPreference" class="form-label">Preferred Examination Mode</label>
+                                <select id="examPreference" name="examPreference" class="form-select" required>
+                                    <option value="">Select preference</option>
+                                    <option value="Offline Centre (Subject to Availability)">Offline Centre (Subject to Availability)</option>
+                                    <option value="Online Proctored (If Offered)">Online Proctored (If Offered)</option>
+                                    <option value="No Preference — Follow Official Mode">No Preference — Follow Official Mode</option>
+                                </select>
+                                <span class="form-error" id="error-examPreference" aria-live="polite"></span>
+                            </div>
+
+                            <div class="form-field form-field--full">
+                                <span class="form-label" id="lakshya-student-label">Are you an existing Lakshya Private Tuitions student?</span>
+                                <div class="radio-group" role="radiogroup" aria-labelledby="lakshya-student-label">
+                                    <label class="radio-pill">
+                                        <input type="radio" name="existingLakshya" value="Yes" required>
+                                        <span>Yes</span>
+                                    </label>
+                                    <label class="radio-pill">
+                                        <input type="radio" name="existingLakshya" value="No" required>
+                                        <span>No (External Student)</span>
+                                    </label>
+                                </div>
+                                <span class="form-error" id="error-existingLakshya" aria-live="polite"></span>
+                            </div>
+                        </div>
+
+                        <div class="reg-nav">
+                            <button type="button" class="btn btn--secondary" data-prev-step="2">← Back</button>
+                            <button type="button" class="btn btn--primary" data-next-step="4">
+                                Review Application <span aria-hidden="true">→</span>
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Step 4: Review -->
+                    <section class="reg-step" data-step="4" aria-labelledby="step4-title">
+                        <h2 class="display-md" id="step4-title">Review Your Details</h2>
+                        <p class="text-muted" style="margin-top: 0.35rem; font-size: 0.92rem;">
+                            Please verify all information before generating your prototype registration ID.
+                        </p>
+
+                        <div class="review-grid" id="review-summary">
+                            <!-- Populated dynamically by scripts/registration.js -->
+                        </div>
+
+                        <div id="reg-submit-error" class="form-error" role="alert" style="margin-top: 1.25rem; font-size: 0.88rem; min-height: 0;"></div>
+
+                        <div class="reg-nav">
+                            <button type="button" class="btn btn--secondary" data-prev-step="3">← Back</button>
+                            <button type="submit" class="btn btn--gold" id="submit-reg-btn">
+                                Confirm Registration
+                            </button>
+                        </div>
+                    </section>
+
+                    <!-- Step 5: Confirmation -->
+                    <section class="reg-step" data-step="5" aria-labelledby="step5-title">
+                        <div class="success-panel">
+                            <div class="success-badge" aria-hidden="true">&#10003;</div>
+                            <span class="badge badge--gold" id="confirmed-badge">Confirmed</span>
+                            <h2 class="display-lg" id="step5-title">YOU'RE IN.</h2>
+                            <p class="lead" style="text-align: center;">
+                                Your journey to the Lakshya Excellence Challenge begins here.
+                            </p>
+
+                            <div class="reg-id-box">
+                                <span class="reg-id-box__label" id="confirmed-id-label">Registration ID</span>
+                                <span class="reg-id-box__value tabular" id="confirmed-reg-id">LEC27-C00-0000</span>
+                            </div>
+
+                            <p class="text-muted" id="confirmed-note" style="font-size: 0.86rem; max-width: 52ch;">
+                                Your registration has been recorded. Keep your Registration ID for future admit card and examination updates.
+                            </p>
+
+                            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 0.75rem;">
+                                <a href="exam-instructions.html" class="btn btn--primary">Proceed to Demo Examination →</a>
+                                <button type="button" class="btn btn--secondary" id="register-another-btn">Register Another Candidate</button>
+                                <a href="index.html" class="btn btn--ghost">Return to Home</a>
+                            </div>
+                        </div>
+                    </section>
+                </form>
+            </div>
+
+            <!-- Developer / Prototype Data Inspector -->
+            <div class="dev-inspector">
+                <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;">
+                    <div>
+                        <strong style="font-family: var(--font-display); font-size: 0.9rem;">Prototype Data Inspector (Local Browser Storage)</strong>
+                        <p class="text-muted" style="font-size: 0.8rem;">Inspect or clear demo submissions stored in <code>localStorage</code>.</p>
+                    </div>
+                    <div style="display: flex; gap: 0.65rem;">
+                        <button type="button" class="btn btn--secondary btn--sm" id="toggle-inspector-btn" aria-expanded="false">View Saved Data</button>
+                        <button type="button" class="btn btn--ghost btn--sm" id="clear-inspector-btn">Clear</button>
+                    </div>
+                </div>
+                <pre class="dev-inspector__pre" id="inspector-output" hidden></pre>
+            </div>
+        </div>
+    </main>
+
+    <script defer src="scripts/config.js"></script>
+    <script defer src="scripts/utils.js"></script>
+    <script defer src="scripts/registration.js"></script>
+</body>
+</html>

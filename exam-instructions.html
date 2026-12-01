@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examination Instructions | LEC 2027 Demo</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logos/lec-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <header class="navbar is-scrolled">
+        <div class="container navbar__inner">
+            <a href="index.html" class="brand-lockup">
+                <img src="assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">LEC <span>2027</span></span>
+                    <span class="brand-lockup__sub">Demo Examination Portal</span>
+                </span>
+            </a>
+            <div class="navbar__actions" style="display: flex;">
+                <a href="index.html" class="btn btn--secondary btn--sm">← Back to Overview</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="reg-page">
+        <div class="container reg-shell">
+            <div class="prototype-banner" role="note">
+                <div>
+                    <strong>Interactive CBT Prototype:</strong>
+                    <span>This is a simulated Computer-Based Test (CBT) demonstration for presentation purposes.</span>
+                </div>
+                <span class="badge badge--gold">Demo Exam</span>
+            </div>
+
+            <div class="reg-card">
+                <span class="eyebrow" style="margin-bottom: 0.5rem;">
+                    <span class="eyebrow__dot" aria-hidden="true"></span>
+                    PRE-EXAMINATION BRIEFING
+                </span>
+                <h1 class="display-lg" style="margin-bottom: 1.5rem;">EXAMINATION INSTRUCTIONS.</h1>
+
+                <!-- Active Candidate Card -->
+                <div class="review-block" id="candidate-brief-card" style="margin-bottom: 1.75rem;">
+                    <!-- Populated by inline script -->
+                </div>
+
+                <!-- Paper Summary -->
+                <div class="drawer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0.85rem; margin-bottom: 1.75rem;">
+                    <div class="review-block" style="padding: 1rem;">
+                        <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;">Questions</div>
+                        <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700;">20 MCQs</div>
+                    </div>
+                    <div class="review-block" style="padding: 1rem;">
+                        <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;">Duration</div>
+                        <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700;">20 Minutes</div>
+                    </div>
+                    <div class="review-block" style="padding: 1rem;">
+                        <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;">Marking (Demo)</div>
+                        <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700;">+4 / 0</div>
+                    </div>
+                    <div class="review-block" style="padding: 1rem;">
+                        <div class="text-muted" style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.1em;">Maximum Marks</div>
+                        <div style="font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--gold);">80</div>
+                    </div>
+                </div>
+
+                <!-- Rules -->
+                <div style="margin-bottom: 1.75rem;">
+                    <h2 class="display-md" style="font-size: 1.15rem; margin-bottom: 0.85rem;">General Instructions</h2>
+                    <ul style="display: grid; gap: 0.65rem; color: var(--text-muted); font-size: 0.92rem; padding-left: 1.1rem; list-style: disc;">
+                        <li>The paper covers <strong>Mathematics</strong>, <strong>Science</strong>, <strong>Logical Reasoning</strong>, and <strong>General Aptitude</strong>.</li>
+                        <li>A live countdown timer runs at the top right. The examination auto-submits when the timer reaches <code>00:00</code>.</li>
+                        <li>Use the side <strong>Question Palette</strong> to jump directly to any question (01–20).</li>
+                        <li>Click <strong>Save &amp; Next</strong> to record your response, or <strong>Mark for Review &amp; Next</strong> to flag a question for revisiting.</li>
+                        <li>Results are calculated automatically from your selected answers upon submission.</li>
+                    </ul>
+                </div>
+
+                <!-- Palette Legend -->
+                <div style="display: flex; flex-wrap: wrap; gap: 1rem; padding: 1rem; border-radius: var(--radius-md); background: var(--bg-deep); border: 1px solid var(--border-hairline); margin-bottom: 1.75rem; font-size: 0.82rem;">
+                    <span style="display: inline-flex; align-items: center; gap: 0.45rem;"><span style="width: 14px; height: 14px; border-radius: 4px; background: var(--blue-electric); display: inline-block;"></span> Answered</span>
+                    <span style="display: inline-flex; align-items: center; gap: 0.45rem;"><span style="width: 14px; height: 14px; border-radius: 4px; background: var(--gold); display: inline-block;"></span> Marked for Review</span>
+                    <span style="display: inline-flex; align-items: center; gap: 0.45rem;"><span style="width: 14px; height: 14px; border-radius: 4px; border: 1.5px solid var(--error); display: inline-block;"></span> Not Answered</span>
+                    <span style="display: inline-flex; align-items: center; gap: 0.45rem;"><span style="width: 14px; height: 14px; border-radius: 4px; background: var(--bg-surface); border: 1px solid var(--border-strong); display: inline-block;"></span> Not Visited</span>
+                </div>
+
+                <!-- Declaration -->
+                <label id="agree-label" style="display: flex; align-items: flex-start; gap: 0.75rem; cursor: pointer; margin-bottom: 0.75rem; font-size: 0.9rem; padding: 0.75rem; border-radius: var(--radius-sm); border: 1px solid transparent; transition: border-color 180ms ease;">
+                    <input type="checkbox" id="agree-instructions" style="margin-top: 0.25rem; width: 18px; height: 18px; accent-color: var(--blue-electric);">
+                    <span>I have read and understood the demonstration examination instructions and am ready to begin the test.</span>
+                </label>
+                <div id="agree-error" class="form-error" role="alert" style="margin-bottom: 1.25rem; min-height: 1.2em;"></div>
+
+                <div class="reg-nav" style="margin-top: 0;">
+                    <a href="registration.html" class="btn btn--secondary">← Update Registration</a>
+                    <button type="button" class="btn btn--primary" id="start-exam-btn">
+                        Start Examination →
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script defer src="scripts/config.js"></script>
+    <script defer src="scripts/utils.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const { qs, escapeHtml, getActiveCandidate, setActiveCandidate, generateMockRegistrationId } = window.LECUtils;
+            let candidate = getActiveCandidate();
+
+            if (!candidate) {
+                candidate = {
+                    registrationId: generateMockRegistrationId("10"),
+                    fullName: "Demo Presenter",
+                    currentClass: "10",
+                    schoolName: "Demo School",
+                    cityArea: "Presentation Mode",
+                    existingLakshya: "No",
+                    prototypeOnly: true
+                };
+                setActiveCandidate(candidate);
+            }
+
+            const card = qs("#candidate-brief-card");
+            if (card) {
+                card.innerHTML = `
+                    <div class="review-block__head">
+                        <span class="review-block__title">Active Candidate</span>
+                        <span class="badge badge--gold">${escapeHtml(candidate.registrationId)}</span>
+                    </div>
+                    <dl class="review-dl">
+                        <div class="review-row"><dt>Candidate Name</dt><dd>${escapeHtml(candidate.fullName)}</dd></div>
+                        <div class="review-row"><dt>Standard</dt><dd>Class ${escapeHtml(candidate.currentClass)}</dd></div>
+                        <div class="review-row"><dt>School</dt><dd>${escapeHtml(candidate.schoolName || "Demo Institution")}</dd></div>
+                    </dl>
+                `;
+            }
+
+            const checkbox = qs("#agree-instructions");
+            const agreeLabel = qs("#agree-label");
+            const agreeError = qs("#agree-error");
+            const startBtn = qs("#start-exam-btn");
+
+            if (checkbox && startBtn) {
+                checkbox.addEventListener("change", () => {
+                    if (checkbox.checked) {
+                        if (agreeError) agreeError.textContent = "";
+                        if (agreeLabel) agreeLabel.style.borderColor = "transparent";
+                    }
+                });
+
+                startBtn.addEventListener("click", () => {
+                    if (!checkbox.checked) {
+                        if (agreeError) {
+                            agreeError.textContent = "Please check the acknowledgment box above before starting the examination.";
+                        }
+                        if (agreeLabel) {
+                            agreeLabel.style.borderColor = "var(--error)";
+                        }
+                        checkbox.focus();
+                        return;
+                    }
+                    localStorage.removeItem("lec_2027_exam_session");
+                    window.location.href = "exam.html";
+                });
+            }
+        });
+    </script>
+</body>
+</html>

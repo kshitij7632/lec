@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Admin Dashboard | Lakshya Excellence Challenge 2027</title>
+    <meta name="robots" content="noindex, nofollow">
+
+    <link rel="icon" type="image/svg+xml" href="../assets/logos/lec-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/components.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+    <div class="admin-shell">
+        <div class="admin-sidebar-backdrop" id="admin-sidebar-backdrop" aria-hidden="true"></div>
+        <!-- Sidebar -->
+        <aside class="admin-sidebar" id="admin-sidebar" aria-label="Demo Admin Navigation">
+            <div>
+                <div class="brand-lockup">
+                    <img src="../assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                    <span class="brand-lockup__text">
+                        <span class="brand-lockup__name">LEC <span>DEMO</span></span>
+                        <span class="brand-lockup__sub">Admin Presentation</span>
+                    </span>
+                </div>
+
+                <nav class="admin-nav">
+                    <button type="button" class="admin-nav__btn is-active" data-admin-view="overview">
+                        <span>Overview</span>
+                    </button>
+                    <button type="button" class="admin-nav__btn" data-admin-view="participants">
+                        <span>Participants &amp; Results</span>
+                        <span class="badge" id="nav-reg-count">0</span>
+                    </button>
+                    <button type="button" class="admin-nav__btn" data-admin-view="qbank">
+                        <span>Question Bank (20)</span>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="admin-sidebar__footer">
+                <span class="badge badge--gold" style="align-self: flex-start;">Local Demo Mode</span>
+                <button type="button" class="btn btn--secondary btn--sm" id="reset-demo-btn" style="width: 100%;">
+                    Reset Session Data
+                </button>
+                <a href="../index.html" class="text-muted" style="font-size: 0.8rem; text-align: center;">
+                    ← Back to Public Site
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="admin-main">
+            <div class="admin-topbar">
+                <span class="brand-lockup__name">LEC <span>DEMO ADMIN</span></span>
+                <button type="button" class="btn btn--secondary btn--sm" id="mobile-sidebar-toggle">Menu</button>
+            </div>
+
+            <div class="prototype-banner" style="margin-bottom: 1.5rem;" role="note">
+                <div>
+                    <strong>Demo Admin Dashboard (No Real Database):</strong>
+                    <span>Displays mock sample participants combined with any registrations and CBT exam attempts completed in this browser session.</span>
+                </div>
+                <a href="../registration.html" class="btn btn--secondary btn--sm">New Student Demo →</a>
+            </div>
+
+            <!-- View: Overview -->
+            <section class="admin-section is-active" id="view-overview">
+                <div class="admin-view-header">
+                    <div>
+                        <span class="eyebrow" style="margin-bottom: 0.25rem;">PRESENTATION OVERVIEW</span>
+                        <h1 class="display-md">Competition Analytics</h1>
+                    </div>
+                    <button type="button" class="btn btn--secondary btn--sm" id="refresh-data-btn">Refresh</button>
+                </div>
+
+                <div class="kpi-grid" id="overview-kpis"></div>
+                <div class="charts-grid" id="overview-charts" style="margin-bottom: 1.75rem;"></div>
+
+                <div class="data-card">
+                    <div style="padding: 1.15rem 1.35rem; border-bottom: 1px solid var(--border-hairline); display: flex; justify-content: space-between; align-items: center;">
+                        <h2 class="chart-card__title">Recent Demo Participants</h2>
+                        <span class="text-muted" style="font-size: 0.8rem;">Click any row for details</span>
+                    </div>
+                    <div class="admin-table-wrap">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Demo Reg ID</th>
+                                    <th>Student Name</th>
+                                    <th>Class</th>
+                                    <th>Source</th>
+                                    <th>Exam Status</th>
+                                    <th>Score</th>
+                                </tr>
+                            </thead>
+                            <tbody id="recent-table-body"></tbody>
+                        </table>
+                    </div>
+                    <div class="mobile-reg-cards" id="recent-mobile-cards"></div>
+                </div>
+            </section>
+
+            <!-- View: Participants & Results -->
+            <section class="admin-section" id="view-participants">
+                <div class="admin-view-header">
+                    <div>
+                        <span class="eyebrow" style="margin-bottom: 0.25rem;">DIRECTORY</span>
+                        <h1 class="display-md">Demo Participants &amp; Results</h1>
+                    </div>
+                </div>
+
+                <div class="filter-bar" style="grid-template-columns: 1.6fr 1fr 1fr auto;">
+                    <input type="search" id="reg-search" class="form-input" placeholder="Search student name, Demo ID, or school...">
+                    <select id="reg-filter-class" class="form-select">
+                        <option value="">All Classes</option>
+                        <option value="8">Class 8</option>
+                        <option value="9">Class 9</option>
+                        <option value="10">Class 10</option>
+                        <option value="11">Class 11</option>
+                        <option value="12">Class 12</option>
+                    </select>
+                    <select id="reg-filter-attempt" class="form-select">
+                        <option value="">All Statuses</option>
+                        <option value="attempted">Exam Completed</option>
+                        <option value="registered">Registered Only</option>
+                    </select>
+                    <button type="button" class="btn btn--ghost btn--sm" id="reset-filters-btn">Reset</button>
+                </div>
+
+                <div class="data-card">
+                    <div class="admin-table-wrap">
+                        <table class="admin-table">
+                            <thead>
+                                <tr>
+                                    <th>Demo Reg ID</th>
+                                    <th>Student Name</th>
+                                    <th>Class</th>
+                                    <th>School</th>
+                                    <th>Source</th>
+                                    <th>Score</th>
+                                    <th>Accuracy</th>
+                                </tr>
+                            </thead>
+                            <tbody id="reg-table-body"></tbody>
+                        </table>
+                    </div>
+                    <div class="mobile-reg-cards" id="reg-mobile-cards"></div>
+                </div>
+            </section>
+
+            <!-- View: Sample Question Bank Preview -->
+            <section class="admin-section" id="view-qbank">
+                <div class="admin-view-header">
+                    <div>
+                        <span class="eyebrow" style="margin-bottom: 0.25rem;">EXAMINATION CONTENT</span>
+                        <h1 class="display-md">Sample Question Bank (20 MCQs)</h1>
+                    </div>
+                    <div class="pill-tabs" id="qbank-filter-tabs">
+                        <button type="button" class="pill-tab is-active" data-qb-subject="All">All</button>
+                        <button type="button" class="pill-tab" data-qb-subject="Mathematics">Mathematics</button>
+                        <button type="button" class="pill-tab" data-qb-subject="Science">Science</button>
+                        <button type="button" class="pill-tab" data-qb-subject="Logical Reasoning">Reasoning</button>
+                        <button type="button" class="pill-tab" data-qb-subject="General Aptitude">Aptitude</button>
+                    </div>
+                </div>
+
+                <div id="qbank-list" style="display: grid; gap: 1rem;"></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Student Profile & Attempt Drawer -->
+    <div class="drawer-backdrop" id="student-drawer-backdrop" role="dialog" aria-modal="true" aria-labelledby="drawer-student-name" aria-hidden="true">
+        <div class="student-drawer">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem;">
+                <div>
+                    <span class="badge badge--gold" id="drawer-reg-id">DEMO-LEC27</span>
+                    <h2 class="display-md" id="drawer-student-name" style="margin-top: 0.5rem;">Student Name</h2>
+                </div>
+                <button type="button" class="modal-dialog__close" id="close-drawer-btn" aria-label="Close profile">&times;</button>
+            </div>
+
+            <div class="drawer-grid" id="drawer-details-grid"></div>
+        </div>
+    </div>
+
+    <script defer src="../scripts/utils.js"></script>
+    <script defer src="../scripts/exam-questions.js"></script>
+    <script defer src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo Examination | Lakshya Excellence Challenge 2027</title>
+    <link rel="icon" type="image/svg+xml" href="assets/logos/lec-mark.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/exam.css">
+</head>
+<body class="cbt-body">
+    <!-- Top Bar -->
+    <header class="cbt-topbar">
+        <div class="cbt-candidate">
+            <img src="assets/logos/lec-mark.svg" alt="" width="34" height="34">
+            <div class="cbt-candidate__meta">
+                <span class="cbt-candidate__name" id="cbt-candidate-name">Candidate</span>
+                <span class="cbt-candidate__id" id="cbt-candidate-meta">DEMO-LEC27 · Class 10</span>
+            </div>
+            <span class="badge badge--gold">Demo CBT</span>
+        </div>
+
+        <div class="cbt-controls-right">
+            <div class="cbt-timer" id="cbt-timer" role="timer" aria-label="Time remaining">
+                <span class="cbt-timer__label">Time Left</span>
+                <span id="cbt-timer-display">20:00</span>
+            </div>
+            <button type="button" class="btn btn--secondary btn--sm cbt-palette-toggle" id="cbt-palette-toggle" aria-expanded="false" aria-controls="cbt-palette-drawer">
+                Palette
+            </button>
+            <button type="button" class="btn btn--gold btn--sm" id="cbt-submit-trigger">Submit</button>
+        </div>
+    </header>
+
+    <!-- Main CBT Workspace -->
+    <main class="cbt-workspace">
+        <!-- Question Area -->
+        <section class="cbt-question-card" aria-label="Question Area">
+            <div class="cbt-q-header">
+                <span class="cbt-q-num" id="cbt-q-number">Question 01 of 20</span>
+                <span class="badge badge--blue" id="cbt-q-subject">Mathematics</span>
+            </div>
+
+            <h1 class="cbt-q-stem" id="cbt-q-stem">Loading question...</h1>
+
+            <div class="cbt-options" id="cbt-options" role="radiogroup" aria-label="Answer options">
+                <!-- Populated by scripts/exam.js -->
+            </div>
+
+            <div class="cbt-actions">
+                <div class="cbt-actions__group">
+                    <button type="button" class="btn btn--secondary btn--sm" id="btn-prev">← Previous</button>
+                    <button type="button" class="btn btn--ghost btn--sm" id="btn-clear">Clear Answer</button>
+                </div>
+
+                <div class="cbt-actions__group">
+                    <button type="button" class="btn btn--secondary btn--sm" id="btn-review">Mark for Review &amp; Next</button>
+                    <button type="button" class="btn btn--primary btn--sm" id="btn-save-next">Save &amp; Next →</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Question Palette (Side Panel on Desktop, Drawer on Mobile) -->
+        <div class="cbt-palette-backdrop" id="cbt-palette-backdrop" aria-hidden="true"></div>
+        <aside class="cbt-palette-card" id="cbt-palette-drawer" aria-label="Question Palette">
+            <div style="display: flex; align-items: flex-start; justify-content: space-between; gap: 0.75rem;">
+                <div>
+                    <h2 style="font-family: var(--font-display); font-size: 0.95rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;">
+                        Question Palette
+                    </h2>
+                    <p class="text-muted" style="font-size: 0.78rem; margin-top: 0.2rem;">
+                        Click any number to jump directly.
+                    </p>
+                </div>
+                <button type="button" class="modal-dialog__close cbt-palette-close" id="cbt-palette-close" aria-label="Close palette">&times;</button>
+            </div>
+
+            <div class="cbt-stats-mini" id="cbt-stats-mini">
+                <!-- Populated by scripts/exam.js -->
+            </div>
+
+            <div class="cbt-palette-grid" id="cbt-palette-grid">
+                <!-- Populated by scripts/exam.js -->
+            </div>
+
+            <button type="button" class="btn btn--gold" id="cbt-submit-palette" style="width: 100%;">
+                Finish &amp; Submit Exam
+            </button>
+        </aside>
+    </main>
+
+    <!-- Submission Confirmation Modal -->
+    <div class="modal-backdrop" id="submit-modal" role="dialog" aria-modal="true" aria-labelledby="submit-modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-dialog__header">
+                <h2 class="display-md" id="submit-modal-title">Submit Demo Examination?</h2>
+                <button type="button" class="modal-dialog__close" id="close-submit-modal" aria-label="Cancel">&times;</button>
+            </div>
+            <p class="text-muted" style="font-size: 0.92rem; margin-bottom: 1.25rem;">
+                Please review your attempt summary before submitting. Your score will be calculated immediately.
+            </p>
+            <div id="submit-summary-counts" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.75rem; margin-bottom: 1.5rem;"></div>
+            <div style="display: flex; justify-content: flex-end; gap: 0.75rem;">
+                <button type="button" class="btn btn--secondary btn--sm" id="cancel-submit-btn">Resume Exam</button>
+                <button type="button" class="btn btn--primary btn--sm" id="confirm-submit-btn">Confirm Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script defer src="scripts/utils.js"></script>
+    <script defer src="scripts/exam-questions.js"></script>
+    <script defer src="scripts/exam.js"></script>
+</body>
+</html>

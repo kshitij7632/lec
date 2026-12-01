@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakshya Excellence Challenge 2027 | Challenge Your Potential</title>
+    <meta name="description" content="Participate in the Lakshya Excellence Challenge — an academic talent hunt and scholarship competition for students from Classes 8 to 12, powered by Lakshya Private Tuitions.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Lakshya Excellence Challenge 2027 | Challenge Your Potential">
+    <meta property="og:description" content="Identify Talent. Reward Excellence. Inspire Futures. An academic talent hunt and scholarship competition for Classes 8 to 12.">
+    <meta property="og:type" content="website">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/logos/lec-mark.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/components.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__inner">
+            <a href="#hero" class="brand-lockup" aria-label="Lakshya Excellence Challenge 2027 Home">
+                <img src="assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                <span class="brand-lockup__text">
+                    <span class="brand-lockup__name">LEC <span>2027</span></span>
+                    <span class="brand-lockup__sub">Lakshya Private Tuitions</span>
+                </span>
+            </a>
+
+            <nav class="navbar__links" aria-label="Primary Navigation">
+                <a href="#overview" class="navbar__link">Overview</a>
+                <a href="#competition" class="navbar__link">Competition</a>
+                <a href="#scholarships" class="navbar__link">Scholarships</a>
+                <a href="#eligibility" class="navbar__link">Eligibility</a>
+                <a href="#faq" class="navbar__link">FAQ</a>
+            </nav>
+
+            <div class="navbar__actions">
+                <a href="registration.html" class="btn btn--primary btn--sm" data-register-cta>Register Now</a>
+                <button type="button" class="navbar__toggle" id="mobile-menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open navigation menu">
+                    <span class="hamburger" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+        <nav class="mobile-menu__nav" aria-label="Mobile Navigation">
+            <a href="#overview" class="mobile-menu__link">Overview <span>01</span></a>
+            <a href="#competition" class="mobile-menu__link">Competition <span>02</span></a>
+            <a href="#scholarships" class="mobile-menu__link">Scholarships <span>03</span></a>
+            <a href="#eligibility" class="mobile-menu__link">Eligibility <span>04</span></a>
+            <a href="#faq" class="mobile-menu__link">FAQ <span>05</span></a>
+        </nav>
+        <div class="mobile-menu__footer">
+            <a href="registration.html" class="btn btn--primary" data-register-cta>Register Now</a>
+            <p class="text-muted" style="font-size: 0.82rem; text-align: center;">
+                Lakshya Excellence Challenge · Edition 2027
+            </p>
+        </div>
+    </div>
+
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section class="hero" id="hero" aria-labelledby="hero-heading">
+            <div class="hero__grid-bg" aria-hidden="true"></div>
+            <div class="container hero__layout">
+                <div class="hero__content">
+                    <div class="hero__eyebrow-row">
+                        <span class="eyebrow" style="margin-bottom: 0;">
+                            <span class="eyebrow__dot" aria-hidden="true"></span>
+                            LAKSHYA PRIVATE TUITIONS PRESENTS · 2027
+                        </span>
+                        <span class="hero__edition-tag">LEC 2027</span>
+                    </div>
+
+                    <h1 class="display-xl hero__title" id="hero-heading">
+                        YOUR POTENTIAL.<br>
+                        YOUR MOMENT.<br>
+                        <span class="hero__title-accent">YOUR CHALLENGE.</span>
+                    </h1>
+
+                    <p class="lead hero__subtitle">
+                        An opportunity for ambitious students to challenge themselves, demonstrate their ability and earn recognition through the Lakshya Excellence Challenge.
+                    </p>
+
+                    <div class="hero__actions">
+                        <a href="registration.html" class="btn btn--primary" data-register-cta>
+                            Enter the Challenge
+                            <span aria-hidden="true">→</span>
+                        </a>
+                        <a href="#overview" class="btn btn--secondary">Explore LEC</a>
+                    </div>
+
+                    <div class="hero__meta-strip">
+                        <div class="hero__meta-item">
+                            <span class="hero__meta-label">Eligible Standards</span>
+                            <span class="hero__meta-value">Classes 08 – 12</span>
+                        </div>
+                        <div class="hero__meta-item">
+                            <span class="hero__meta-label">Access</span>
+                            <span class="hero__meta-value">Open to All Schools</span>
+                        </div>
+                        <div class="hero__meta-item">
+                            <span class="hero__meta-label">Edition Status</span>
+                            <span class="hero__meta-value text-gold" id="hero-status-text">Registrations Opening Soon</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abstract Architectural Orbital Visual -->
+                <div class="hero__visual" aria-hidden="true">
+                    <div class="orbital-stage">
+                        <svg class="orbital-svg" viewBox="0 0 460 460" fill="none">
+                            <defs>
+                                <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" stop-color="#4169FF" stop-opacity="0.28"/>
+                                    <stop offset="100%" stop-color="#4169FF" stop-opacity="0"/>
+                                </radialGradient>
+                            </defs>
+                            <circle cx="230" cy="230" r="190" fill="url(#coreGlow)"/>
+                            <!-- Outer Blueprint Ring -->
+                            <circle cx="230" cy="230" r="208" stroke="#F8FAFF" stroke-opacity="0.08" stroke-width="1"/>
+                            <g class="orbital-ring-slow">
+                                <circle cx="230" cy="230" r="184" stroke="#4169FF" stroke-opacity="0.35" stroke-width="1.25" stroke-dasharray="6 10"/>
+                                <circle cx="230" cy="46" r="4.5" fill="#648BFF"/>
+                                <circle cx="414" cy="230" r="3.5" fill="#F2C66D"/>
+                            </g>
+                            <g class="orbital-ring-rev">
+                                <circle cx="230" cy="230" r="138" stroke="#F8FAFF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="2 8"/>
+                                <circle cx="92" cy="230" r="4" fill="#F8FAFF"/>
+                            </g>
+                            <!-- Inner Geometric Frame -->
+                            <rect x="148" y="148" width="164" height="164" rx="22" transform="rotate(45 230 230)" stroke="#4169FF" stroke-opacity="0.32" stroke-width="1.25"/>
+                            <circle cx="230" cy="230" r="88" fill="#121A2B" stroke="#F8FAFF" stroke-opacity="0.16" stroke-width="1.25"/>
+                            <!-- Crosshairs -->
+                            <line x1="230" y1="12" x2="230" y2="44" stroke="#F8FAFF" stroke-opacity="0.2"/>
+                            <line x1="230" y1="416" x2="230" y2="448" stroke="#F8FAFF" stroke-opacity="0.2"/>
+                            <line x1="12" y1="230" x2="44" y2="230" stroke="#F8FAFF" stroke-opacity="0.2"/>
+                            <line x1="416" y1="230" x2="448" y2="230" stroke="#F8FAFF" stroke-opacity="0.2"/>
+                        </svg>
+
+                        <div class="orbital-center">
+                            <span class="orbital-center__code">LEC</span>
+                            <span class="orbital-center__year">2027</span>
+                        </div>
+
+                        <div class="float-chip float-chip--top">
+                            <span class="float-chip__dot"></span>
+                            <div>
+                                <div class="float-chip__title">5 Academic Tiers</div>
+                                <div class="float-chip__sub">Standards 08 to 12</div>
+                            </div>
+                        </div>
+
+                        <div class="float-chip float-chip--right">
+                            <span class="float-chip__dot"></span>
+                            <div>
+                                <div class="float-chip__title">Merit Leaderboard</div>
+                                <div class="float-chip__sub">Peer Benchmarking</div>
+                            </div>
+                        </div>
+
+                        <div class="float-chip float-chip--bottom">
+                            <span class="float-chip__dot float-chip__dot--gold"></span>
+                            <div>
+                                <div class="float-chip__title">Scholarship Track</div>
+                                <div class="float-chip__sub">Merit Recognition</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="#overview" class="hero__scroll-cue" aria-label="Scroll to Overview">
+                <span class="hero__scroll-line" aria-hidden="true"></span>
+                Scroll to explore
+            </a>
+        </section>
+
+        <!-- Announcement / Event Strip -->
+        <div class="ticker-strip" role="region" aria-label="Competition Announcements">
+            <div class="ticker-track" id="ticker-track">
+                <!-- Populated dynamically by scripts/main.js -->
+            </div>
+        </div>
+
+        <!-- Countdown Band -->
+        <section class="countdown-band" aria-label="Competition Countdown">
+            <div class="container">
+                <div class="countdown-box" id="countdown-container">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- About the Competition -->
+        <section class="section" id="overview" aria-labelledby="overview-heading">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div>
+                        <span class="eyebrow">
+                            <span class="eyebrow__dot" aria-hidden="true"></span>
+                            01 · ABOUT THE COMPETITION
+                        </span>
+                        <h2 class="display-lg" id="overview-heading">
+                            MORE THAN AN EXAM.<br>
+                            A MEASURE OF WHAT YOU CAN DO.
+                        </h2>
+                    </div>
+                    <p class="lead">
+                        LEC gives students the opportunity to test their academic knowledge, logical reasoning and problem-solving skills in a serious, competitive environment.
+                    </p>
+                </div>
+
+                <div class="pillars-grid">
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__index">01</div>
+                        <div>
+                            <h3 class="pillar-card__title">CHALLENGE YOURSELF</h3>
+                            <p class="pillar-card__desc">
+                                Test your knowledge beyond the ordinary classroom with structured academic and analytical challenges.
+                            </p>
+                        </div>
+                        <div class="pillar-card__bar" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__index">02</div>
+                        <div>
+                            <h3 class="pillar-card__title">EARN RECOGNITION</h3>
+                            <p class="pillar-card__desc">
+                                Compete with peers in your standard across schools and establish your place on the merit leaderboard.
+                            </p>
+                        </div>
+                        <div class="pillar-card__bar" aria-hidden="true"></div>
+                    </article>
+
+                    <article class="pillar-card reveal">
+                        <div class="pillar-card__index">03</div>
+                        <div>
+                            <h3 class="pillar-card__title">UNLOCK OPPORTUNITIES</h3>
+                            <p class="pillar-card__desc">
+                                Earn merit-based recognition, honours, and scholarship opportunities for your academic journey.
+                            </p>
+                        </div>
+                        <div class="pillar-card__bar" aria-hidden="true"></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Class Categories -->
+        <section class="section section--alt section--bordered" id="competition" aria-labelledby="classes-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">
+                        <span class="eyebrow__dot" aria-hidden="true"></span>
+                        02 · CLASS CATEGORIES
+                    </span>
+                    <h2 class="display-lg" id="classes-heading">SELECT YOUR STANDARD.</h2>
+                    <p class="lead">
+                        Explore the competition structure tailored to your current academic class.
+                    </p>
+                </div>
+
+                <div class="class-explorer reveal">
+                    <div class="class-tabs" role="tablist" aria-label="Select Standard" id="class-tablist">
+                        <!-- Populated dynamically by scripts/main.js -->
+                    </div>
+
+                    <div class="class-dossier" id="class-dossier" role="tabpanel" aria-live="polite" data-watermark="08">
+                        <!-- Populated dynamically by scripts/main.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competition Format Briefing -->
+        <section class="section section--bordered" id="format" aria-labelledby="format-heading">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div>
+                        <span class="eyebrow">
+                            <span class="eyebrow__dot" aria-hidden="true"></span>
+                            03 · COMPETITION BRIEFING
+                        </span>
+                        <h2 class="display-lg" id="format-heading">FORMAT &amp; STRUCTURE.</h2>
+                    </div>
+                    <p class="lead">
+                        Official examination parameters are maintained here. Items marked To Be Announced will update as final guidelines are released.
+                    </p>
+                </div>
+
+                <div class="format-grid reveal" id="format-grid">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Scholarships & Awards -->
+        <section class="section section--alt section--bordered" id="scholarships" aria-labelledby="scholarships-heading">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div>
+                        <span class="eyebrow eyebrow--gold">
+                            <span class="eyebrow__dot" aria-hidden="true"></span>
+                            04 · SCHOLARSHIPS &amp; AWARDS
+                        </span>
+                        <h2 class="display-lg" id="scholarships-heading">
+                            EXCELLENCE DESERVES TO BE REWARDED.
+                        </h2>
+                    </div>
+                    <p class="lead">
+                        High-performing students earn merit recognition and scholarship opportunities based on their standard-wise ranking.
+                    </p>
+                </div>
+
+                <div class="awards-podium reveal" id="awards-podium">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+
+                <div class="awards-honour reveal" id="awards-honour">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+
+                <div class="scholarship-disclaimer reveal" id="scholarship-disclaimer">
+                    <span class="badge badge--gold">Official Note</span>
+                    <span>Scholarship percentages, criteria, and award breakdowns are currently being finalized and will be published in the official LEC 2027 guidelines.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who Can Participate -->
+        <section class="section section--bordered" id="eligibility" aria-labelledby="eligibility-heading">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="eyebrow">
+                        <span class="eyebrow__dot" aria-hidden="true"></span>
+                        05 · ELIGIBILITY
+                    </span>
+                    <h2 class="display-lg" id="eligibility-heading">
+                        FIVE STANDARDS.<br>
+                        ONE CHALLENGE.
+                    </h2>
+                    <p class="lead">
+                        LEC is open to eligible students studying in Classes 8 through 12. Students from Lakshya and other institutions can participate, subject to the final registration guidelines.
+                    </p>
+                </div>
+
+                <div class="eligibility-track reveal">
+                    <div class="eligibility-node">
+                        <span class="eligibility-node__num tabular">08</span>
+                        <span class="eligibility-node__label">Class 8</span>
+                        <span class="eligibility-node__note">Academic &amp; Reasoning</span>
+                    </div>
+                    <div class="eligibility-node">
+                        <span class="eligibility-node__num tabular">09</span>
+                        <span class="eligibility-node__label">Class 9</span>
+                        <span class="eligibility-node__note">Academic &amp; Reasoning</span>
+                    </div>
+                    <div class="eligibility-node">
+                        <span class="eligibility-node__num tabular">10</span>
+                        <span class="eligibility-node__label">Class 10</span>
+                        <span class="eligibility-node__note">Academic &amp; Reasoning</span>
+                    </div>
+                    <div class="eligibility-node">
+                        <span class="eligibility-node__num tabular">11</span>
+                        <span class="eligibility-node__label">Class 11</span>
+                        <span class="eligibility-node__note">Stream / Subject Track</span>
+                    </div>
+                    <div class="eligibility-node">
+                        <span class="eligibility-node__num tabular">12</span>
+                        <span class="eligibility-node__label">Class 12</span>
+                        <span class="eligibility-node__note">Stream / Subject Track</span>
+                    </div>
+                </div>
+
+                <div class="eligibility-callout reveal">
+                    <div>
+                        <span class="badge badge--blue" style="margin-bottom: 0.6rem;">Open Participation</span>
+                        <h3 class="display-md">Not restricted to existing Lakshya students.</h3>
+                        <p class="text-muted" style="margin-top: 0.35rem;">
+                            Ambitious learners from any recognized school are invited to compete on equal footing.
+                        </p>
+                    </div>
+                    <a href="registration.html" class="btn btn--primary" data-register-cta>Proceed to Registration</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Leaderboard Preview -->
+        <section class="section section--alt section--bordered" id="leaderboard" aria-labelledby="leaderboard-heading">
+            <div class="container">
+                <div class="section-header section-header--split reveal">
+                    <div>
+                        <span class="eyebrow">
+                            <span class="eyebrow__dot" aria-hidden="true"></span>
+                            06 · LEADERBOARD PREVIEW
+                        </span>
+                        <h2 class="display-lg" id="leaderboard-heading">COMPETITIVE RANKINGS.</h2>
+                    </div>
+                    <p class="lead">
+                        Standard-wise rankings will be published here once the 2027 examination concludes.
+                    </p>
+                </div>
+
+                <div class="leaderboard-controls reveal">
+                    <div class="pill-tabs" role="tablist" aria-label="Leaderboard Class Filter" id="leaderboard-tabs">
+                        <!-- Populated dynamically by scripts/main.js -->
+                    </div>
+                    <button type="button" class="btn btn--secondary btn--sm" id="toggle-demo-leaderboard" aria-pressed="false">
+                        Preview Sample Format
+                    </button>
+                </div>
+
+                <div class="leaderboard-panel reveal" id="leaderboard-panel">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="section section--bordered" id="faq" aria-labelledby="faq-heading">
+            <div class="container faq-layout">
+                <div class="faq-sticky reveal">
+                    <span class="eyebrow">
+                        <span class="eyebrow__dot" aria-hidden="true"></span>
+                        07 · QUESTIONS
+                    </span>
+                    <h2 class="display-lg" id="faq-heading">FREQUENTLY ASKED.</h2>
+                    <p class="lead" style="margin-top: 1rem;">
+                        Clear answers about eligibility, examination structure, and scholarships for students and parents.
+                    </p>
+                </div>
+
+                <div class="faq-list reveal" id="faq-list">
+                    <!-- Populated dynamically by scripts/main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="final-cta" aria-labelledby="final-cta-heading">
+            <div class="container final-cta__inner reveal">
+                <span class="eyebrow eyebrow--gold" style="margin-bottom: 0;">
+                    <span class="eyebrow__dot" aria-hidden="true"></span>
+                    IDENTIFY TALENT · REWARD EXCELLENCE · INSPIRE FUTURES
+                </span>
+                <h2 class="display-xl" id="final-cta-heading">
+                    THIS IS YOUR<br>
+                    CHANCE TO<br>
+                    STAND OUT.
+                </h2>
+                <p class="lead" style="text-align: center;">
+                    Put your knowledge to the test. Challenge yourself. Discover what you're capable of.
+                </p>
+                <a href="registration.html" class="btn btn--primary" data-register-cta>
+                    Register for LEC
+                    <span aria-hidden="true">→</span>
+                </a>
+                <p class="final-cta__edition">LAKSHYA EXCELLENCE CHALLENGE · 2027</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <a href="#hero" class="brand-lockup" style="margin-bottom: 1rem;">
+                        <img src="assets/logos/lec-mark.svg" alt="" class="brand-lockup__mark" width="36" height="36">
+                        <span class="brand-lockup__text">
+                            <span class="brand-lockup__name">LEC <span>2027</span></span>
+                            <span class="brand-lockup__sub">Powered by Lakshya Private Tuitions</span>
+                        </span>
+                    </a>
+                    <p class="text-muted" style="font-size: 0.88rem; max-width: 34ch;">
+                        IDENTIFY TALENT. REWARD EXCELLENCE. INSPIRE FUTURES.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer__heading">Navigation</h3>
+                    <ul class="footer__list">
+                        <li><a href="#overview" class="footer__link">Overview</a></li>
+                        <li><a href="#competition" class="footer__link">Class Categories</a></li>
+                        <li><a href="#scholarships" class="footer__link">Scholarships</a></li>
+                        <li><a href="#eligibility" class="footer__link">Eligibility</a></li>
+                        <li><a href="#faq" class="footer__link">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer__heading">Contact</h3>
+                    <ul class="footer__list" id="footer-contact-list">
+                        <!-- Populated dynamically from LEC_CONFIG -->
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer__heading">Information</h3>
+                    <ul class="footer__list">
+                        <li><a href="registration.html" class="footer__link">Registration Portal</a></li>
+                        <li><a href="exam-instructions.html" class="footer__link">Demo Examination</a></li>
+                        <li><a href="admin/index.html" class="footer__link">Demo Admin</a></li>
+                        <li><button type="button" class="footer__link" data-modal-open="terms">Terms &amp; Conditions</button></li>
+                        <li><button type="button" class="footer__link" data-modal-open="privacy">Privacy Policy</button></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <span>&copy; 2027 Lakshya Excellence Challenge · Powered by Lakshya Private Tuitions.</span>
+                <span>Prototype Edition · Official dates &amp; guidelines TBA</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky Mobile CTA -->
+    <div class="mobile-sticky-cta" id="mobile-sticky-cta" aria-hidden="true">
+        <div class="mobile-sticky-cta__text">
+            <span class="mobile-sticky-cta__title">LEC 2027</span>
+            <span class="mobile-sticky-cta__sub" id="sticky-cta-sub">Classes 08 – 12</span>
+        </div>
+        <a href="registration.html" class="btn btn--primary btn--sm" data-register-cta>Register Now</a>
+    </div>
+
+    <!-- Legal / Info Modal -->
+    <div class="modal-backdrop" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-dialog__header">
+                <h2 class="display-md" id="modal-title">Information</h2>
+                <button type="button" class="modal-dialog__close" id="modal-close" aria-label="Close modal">&times;</button>
+            </div>
+            <p class="text-muted" id="modal-body" style="font-size: 0.94rem; line-height: 1.65;"></p>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script defer src="scripts/config.js"></script>
+    <script defer src="scripts/utils.js"></script>
+    <script defer src="scripts/main.js"></script>
+</body>
+</html>
